@@ -1,0 +1,7 @@
+model,errors,missed,false_alarm,errors_min,errors_max,accuracy_%,forged_found_%,real_flagged_%
+One stump,194.4,80.2,114.2,193,196,85.58,86.85,15.47
+AdaBoost (slide),4.0,1.2,2.8,3,5,99.7,99.8,0.38
+AdaBoost (full),4.4,1.0,3.4,4,5,99.67,99.84,0.46
+AdaBoost (sklearn),3.4,1.2,2.2,3,4,99.75,99.8,0.3
+Random forest,6.8,0.8,6.0,6,8,99.5,99.87,0.81
+Logistic regression,10.4,1.0,9.4,10,11,99.23,99.84,1.27
